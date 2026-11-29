@@ -1,4 +1,4 @@
-# yesrelay-com
+# Relay
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-yesrelay-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://yesrelay.com/
+Relay provides a business phone number service that lets companies make and receive calls and SMS directly from a web browser or app. It offers team-based pricing, shared inboxes, and integrates with existing workflows, aiming to replace traditional telecom providers while keeping numbers under the company’s brand. The platform emphasizes privacy, no resale of minutes, and easy management for teams of up to ten users.
+
+**Areas:** Business Phone · Communications · SMS · Voice · Team Collaboration
+
+## Relay on APIs.io
+
+Everything profiled for Relay is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/yesrelay-com/](https://apis.io/providers/yesrelay-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Relay Flow Schema API](https://apis.io/apis/yesrelay-com/yesrelay-com-flow-schema-api/) — The Flow Schema API from Relay, for flow schema.
+- [Relay Flows API](https://apis.io/apis/yesrelay-com/yesrelay-com-flows-api/) — The Flows API from Relay, for flows.
+- [Relay MCP API](https://apis.io/apis/yesrelay-com/yesrelay-com-mcp-api/) — The Mcp API from Relay, for mcp.
+- [Relay Me API](https://apis.io/apis/yesrelay-com/yesrelay-com-me-api/) — The Me API from Relay, for me.
+- [Relay Members API](https://apis.io/apis/yesrelay-com/yesrelay-com-members-api/) — The Members API from Relay, for members.
+- [Relay Voices API](https://apis.io/apis/yesrelay-com/yesrelay-com-voices-api/) — The Voices API from Relay, for voices.
+- [Relay Workspaces API](https://apis.io/apis/yesrelay-com/yesrelay-com-workspaces-api/) — The Workspaces API from Relay, for workspaces.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Relay Agentic Access](https://apis.io/agentic-access/yesrelay-com/yesrelay-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AgendaItemPatchReq](https://apis.io/schemas/yesrelay-com/yesrelay-com-agenda-item-patch-req/)
+- [AgendaItemReq](https://apis.io/schemas/yesrelay-com/yesrelay-com-agenda-item-req/)
+- [ContactReq](https://apis.io/schemas/yesrelay-com/yesrelay-com-contact-req/)
+- [FlowCheckReq](https://apis.io/schemas/yesrelay-com/yesrelay-com-flow-check-req/)
+- [FlowCreateReq](https://apis.io/schemas/yesrelay-com/yesrelay-com-flow-create-req/)
+- [FlowDraftReq](https://apis.io/schemas/yesrelay-com/yesrelay-com-flow-draft-req/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Yesrelay Com Context](https://apis.io/jsonld/yesrelay-com/yesrelay-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Relay API Rules](https://apis.io/rules/yesrelay-com/yesrelay-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Relay Authentication](https://apis.io/security/yesrelay-com/yesrelay-com-authentication/)
+- [Relay Domain Security](https://apis.io/security/yesrelay-com/yesrelay-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://yesrelay.com/)
+- [Documentation](https://yesrelay.com/fr/)
+- [Pricing](https://yesrelay.com/fr/tarifs)
+- [Blog](https://yesrelay.com/fr/blog)
+- [Privacy policy](https://yesrelay.com/fr/confidentialite)
+
+## API Evangelist rating
+
+**Kin Score 41.2** — developing · rubric 0.30.0 · scored 2026-11-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 69.6 |
+| Contract quality | 63.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 30.2 |
+| Access clarity | 17.0 |
+
+**Agent readiness 50.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.5** — Telecommunications
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/yesrelay-com/](https://apis.io/providers/yesrelay-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Relay: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/yesrelay-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
